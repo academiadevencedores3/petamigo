@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { PawPrint, MapPin, Mail, Phone, Heart, Home, Package, ShoppingCart, User, Truck, Info } from 'lucide-react';
+import { PawPrint, MapPin, Mail, Phone, Heart, Home, Package, ShoppingCart, User, Truck, Info, Lock } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 
@@ -100,11 +100,11 @@ export const Footer: React.FC = () => {
             <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3 group">
                 <MapPin className="w-5 h-5 text-brand-500 shrink-0 group-hover:scale-110 transition-transform" />
-                <span className="group-hover:text-brand-600 transition-colors">Rua dos Bichinhos, 123<br />Vila Pet, Maceió - AL</span>
+                <span className="group-hover:text-brand-600 transition-colors">Rua dos Bichinhos, 123<br />Vila Pet, São Paulo - SP</span>
               </li>
               <li className="flex items-center gap-3 group">
                 <Phone className="w-5 h-5 text-brand-500 shrink-0 group-hover:scale-110 transition-transform" />
-                <span className="group-hover:text-brand-600 transition-colors">(82) 99309-1738</span>
+                <span className="group-hover:text-brand-600 transition-colors">(11) 99999-9999</span>
               </li>
               <li className="flex items-center gap-3 group">
                 <Mail className="w-5 h-5 text-brand-500 shrink-0 group-hover:scale-110 transition-transform" />
@@ -118,19 +118,23 @@ export const Footer: React.FC = () => {
             <h3 className="text-gray-900 font-bold mb-4">Siga-nos</h3>
             <p className="text-sm text-gray-500 mb-4">Fique por dentro das novidades e promoções exclusivas.</p>
             <div className="grid grid-cols-3 gap-3">
-              <SocialLink href="https://wa.me/5582993091738" label="Instagram" icon={<InstagramIcon />} color="hover:bg-pink-500 hover:border-pink-500" />
-              <SocialLink href="https://wa.me/5582993091738" label="Facebook" icon={<FacebookIcon />} color="hover:bg-blue-600 hover:border-blue-600" />
-              <SocialLink href="https://wa.me/5582993091738" label="WhatsApp" icon={<WhatsappIcon />} color="hover:bg-green-500 hover:border-green-500" />
-              <SocialLink href="https://wa.me/5582993091738" label="YouTube" icon={<YoutubeIcon />} color="hover:bg-red-600 hover:border-red-600" />
-              <SocialLink href="https://wa.me/5582993091738" label="TikTok" icon={<TikTokIcon />} color="hover:bg-black hover:border-black" />
-              <SocialLink href="https://wa.me/5582993091738" label="Telegram" icon={<TelegramIcon />} color="hover:bg-sky-500 hover:border-sky-500" />
+              <SocialLink href="#" label="Instagram" icon={<InstagramIcon />} color="hover:bg-pink-500 hover:border-pink-500" />
+              <SocialLink href="#" label="Facebook" icon={<FacebookIcon />} color="hover:bg-blue-600 hover:border-blue-600" />
+              <SocialLink href="#" label="WhatsApp" icon={<WhatsappIcon />} color="hover:bg-green-500 hover:border-green-500" />
+              <SocialLink href="#" label="YouTube" icon={<YoutubeIcon />} color="hover:bg-red-600 hover:border-red-600" />
+              <SocialLink href="#" label="TikTok" icon={<TikTokIcon />} color="hover:bg-black hover:border-black" />
+              <SocialLink href="#" label="Telegram" icon={<TelegramIcon />} color="hover:bg-sky-500 hover:border-sky-500" />
             </div>
           </div>
         </div>
 
         <div className="border-t border-gray-100 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-400">
           <p>&copy; {new Date().getFullYear()} PetAmigo Market. Todos os direitos reservados.</p>
-          <div className="flex gap-4">
+          <div className="flex items-center gap-4">
+             {/* Admin Link (Subtle) */}
+            <Link to="/login" className="flex items-center gap-1 hover:text-brand-600 transition-colors">
+                <Lock className="w-3 h-3" /> Acesso Restrito
+            </Link>
             <a href="#" className="hover:text-gray-600">Termos de Uso</a>
             <a href="#" className="hover:text-gray-600">Política de Privacidade</a>
           </div>

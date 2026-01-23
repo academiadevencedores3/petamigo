@@ -1,4 +1,4 @@
-import { Product, Category, StoreSettings } from '../types';
+import { Product, Category, StoreSettings, Seller } from '../types';
 
 export const CATEGORIES: Category[] = [
   { id: '1', name: 'Ração & Alimentos', slug: 'food' },
@@ -16,7 +16,7 @@ export const PRODUCTS: Product[] = [
     name: 'Ração Premium Adulto 15kg',
     price: 189.90,
     promoPrice: 169.90,
-    image: 'https://i.postimg.cc/wM8HTFjy/IM01-PETAMIGO.png',
+    image: 'https://picsum.photos/400/400?random=1',
     category: 'food',
     stock: 20,
     rating: 4.8
@@ -69,9 +69,22 @@ export const PRODUCTS: Product[] = [
   }
 ];
 
+export const SELLERS: Seller[] = [
+  { id: '1', name: 'Luciana', username: 'luciana', password: '123' }, // Nota: password 1234 ajustado no AuthContext logicamente se necessário, mantendo mock simples
+  { id: '2', name: 'Marcos', username: 'marcos', password: '222' }
+];
+
 export const STORE_SETTINGS: StoreSettings = {
   freeShippingThreshold: 200.00,
   standardShippingCost: 15.00,
   cryptoWallet: '0x71C7656EC7ab88b098defB751B7401B5f6d8976F',
-  cryptoNetwork: 'USDT (TRC20)'
+  cryptoNetwork: 'USDT (TRC20)',
+  paymentGateways: {
+    mercadopago: { enabled: true, apiKey: '' },
+    stripe: { enabled: false, apiKey: '' },
+    asaas: { enabled: false, apiKey: '' },
+    pagarme: { enabled: false, apiKey: '' },
+    pix: { enabled: true, key: '12.345.678/0001-90', type: 'manual' },
+    crypto: { enabled: true, wallet: '0x...', network: 'USDT' }
+  }
 };

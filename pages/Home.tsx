@@ -119,8 +119,8 @@ export const Home: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-gray-50 pb-20 overflow-x-hidden">
-      {/* Hero Banner */}
-      <div className="bg-gradient-to-r from-brand-600 to-brand-500 text-white pt-8 pb-20 md:pt-16 md:pb-24 px-4 relative overflow-hidden">
+      {/* Hero Banner - Reverted to Gradient Style */}
+      <div className="bg-gradient-to-r from-brand-600 to-brand-500 text-white pt-8 pb-20 md:pt-16 md:pb-32 px-4 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 pattern-dots"></div>
         {/* Decorative Circles */}
         <div className="absolute top-0 right-0 -mr-20 -mt-20 w-60 h-60 md:w-80 md:h-80 bg-white/10 rounded-full blur-3xl"></div>
@@ -176,7 +176,7 @@ export const Home: React.FC = () => {
         </div>
       </div>
 
-      <div ref={productsSectionRef} className="container mx-auto px-4 -mt-10 md:-mt-12 relative z-20">
+      <div ref={productsSectionRef} className="container mx-auto px-4 -mt-10 md:-mt-16 relative z-20">
         {/* Search & Filters Card */}
         <div className="bg-white rounded-3xl shadow-xl border border-gray-100 p-4 md:p-6 mb-8 md:mb-10 flex flex-col gap-4 md:gap-6">
           
